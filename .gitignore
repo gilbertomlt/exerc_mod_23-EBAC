@@ -1,0 +1,15 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Configurações locais de IDE
+.vscode/
+
+# Arquivos temporários (LibreOffice / SO)
+.~lock.*
+.DS_Store
+Thumbs.db
