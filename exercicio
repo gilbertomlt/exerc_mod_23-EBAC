@@ -1,0 +1,12 @@
+Que tal praticar?
+Agora, vamos finalizar o nosso projeto, criando uma aplicação Dash para que o usuário final tenha uma melhor experiência. Desta forma, não é necessário interagir com o Python, o cliente pode usar somente o link gerado pela aplicação.
+
+Passo a passo
+
+Leia o arquivo ‘ecommerce_estatistica.csv’ dentro de um dataframe;
+
+Crie uma aplicação Dash para visualizar os gráficos do módulo anterior;
+
+Como submeter a entrega
+
+Suba no Github e envie o link no campo de entrega.
